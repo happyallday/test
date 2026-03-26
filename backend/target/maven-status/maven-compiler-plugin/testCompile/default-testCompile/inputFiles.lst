@@ -1,0 +1,4 @@
+/root/code/code8/backend/src/test/java/com/example/demo/DemoApplicationTests.java
+/root/code/code8/backend/src/test/java/com/example/demo/common/ResultTest.java
+/root/code/code8/backend/src/test/java/com/example/demo/security/JwtUtilsTest.java
+/root/code/code8/backend/src/test/java/com/example/demo/service/impl/UserServiceImplTest.java
